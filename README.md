@@ -1,2 +1,0 @@
-# Abyan-Farma-lov-you
-.
